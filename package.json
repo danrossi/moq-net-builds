@@ -12,12 +12,11 @@
   "description": "",
   "devDependencies": {
     "typescript": "^6.0.3",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   },
   "workspaces": [
     "moq/js/net",
     "moq/js/clock",
-    "moq/js/pattern",
     "moq/js/auth",
     "moq/js/json",
     "moq/js/hang",
@@ -31,6 +30,6 @@
     "moq/js/libav",
     "moq/js/ui",
     "moq/js/qmux",
-    "moq/js/crypto"
+    "moq/js/common"
   ]
 }
